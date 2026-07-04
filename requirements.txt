@@ -1,0 +1,39 @@
+# ============================================================
+# COPA FUSION — requirements
+# ETL (BeautifulSoup + PDF) + Modelo (Keras/TF) + Optuna + Monte Carlo
+# NÃO instalado aqui. Rode na sua máquina:  pip install -r requirements.txt
+# Python 3.11 recomendado (mesmo padrão do seu otto_modular_py11)
+# ============================================================
+
+# --- Core numérico / dados ---
+numpy>=1.26,<2.1
+pandas>=2.1
+scipy>=1.11              # minimize -> MLE do Dixon-Coles
+
+# --- ETL: scraping + parsing de PDF ---
+requests>=2.31
+beautifulsoup4>=4.12     # "betfulsoap" -> BeautifulSoup
+lxml>=5.1                # parser rápido p/ bs4 e pd.read_html
+html5lib>=1.1            # fallback de parsing
+pdfplumber>=0.11         # extrai texto/tabelas do PDF oficial da FIFA
+Unidecode>=1.3           # normaliza acentos nos nomes p/ join
+
+# --- Modelo: Keras / TensorFlow ---
+tensorflow>=2.15,<2.17   # Keras embutido (tf.keras). Use tensorflow-cpu se não tiver GPU
+# tensorflow-cpu>=2.15,<2.17   # <- descomente se for CPU-only
+
+# --- Otimização de hiperparâmetros ---
+optuna>=3.5
+optuna-integration>=3.6  # TFKerasPruningCallback
+
+# --- Métricas / avaliação probabilística ---
+scikit-learn>=1.4
+
+# --- Visualização (notebook) ---
+matplotlib>=3.8
+seaborn>=0.13
+
+# --- Notebook ---
+jupyterlab>=4.0
+ipykernel>=6.29
+tqdm>=4.66

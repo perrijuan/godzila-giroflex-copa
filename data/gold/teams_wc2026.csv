@@ -1,0 +1,49 @@
+team,fifa_code,is_host,team_id
+Algeria,ALG,0,1
+Argentina,ARG,0,2
+Australia,AUS,0,3
+Austria,AUT,0,4
+Belgium,BEL,0,5
+Bosnia and Herzegovina,BIH,0,6
+Brazil,BRA,0,7
+Cape Verde,CPV,0,8
+Canada,CAN,1,9
+Colombia,COL,0,10
+DR Congo,COD,0,11
+Ivory Coast,CIV,0,12
+Croatia,CRO,0,13
+Curaçao,CUW,0,14
+Czech Republic,CZE,0,15
+Ecuador,ECU,0,16
+Egypt,EGY,0,17
+England,ENG,0,18
+France,FRA,0,19
+Germany,GER,0,20
+Ghana,GHA,0,21
+Haiti,HAI,0,22
+Iran,IRN,0,23
+Iraq,IRQ,0,24
+Japan,JPN,0,25
+Jordan,JOR,0,26
+South Korea,KOR,0,27
+Mexico,MEX,1,28
+Morocco,MAR,0,29
+Netherlands,NED,0,30
+New Zealand,NZL,0,31
+Norway,NOR,0,32
+Panama,PAN,0,33
+Paraguay,PAR,0,34
+Portugal,POR,0,35
+Qatar,QAT,0,36
+Saudi Arabia,KSA,0,37
+Scotland,SCO,0,38
+Senegal,SEN,0,39
+South Africa,RSA,0,40
+Spain,ESP,0,41
+Sweden,SWE,0,42
+Switzerland,SUI,0,43
+Tunisia,TUN,0,44
+Turkey,TUR,0,45
+Uruguay,URU,0,46
+United States,USA,1,47
+Uzbekistan,UZB,0,48
